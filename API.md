@@ -18,7 +18,7 @@ GET, POST. Ambos requieren permisos de administrador.
 ## `/users/<id>`
 GET, PUT, DELETE. Los tres requieren permisos de administrador.
 
-## `/my_events`, `/contacts`, `/groups`, `/groups/<id>/members`
+## `/my_events`, `/my_classes`, `/my_friends`, `/contacts`, `/groups`, `/groups/<id>/members`
 GET, POST. Ambos requieren que se haya iniciado sesión.
 
 GET a `/groups/<id>/members` también requiere que el usuario actual sea miembro del grupo en cuestión. POST a `/groups/<id>/members` también requiere que el usuario actual sea el administrador del grupo en cuestión.
